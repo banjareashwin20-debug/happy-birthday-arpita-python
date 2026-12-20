@@ -1,5 +1,9 @@
 # Happy Birthday Arpita 🌸
 
+[Open the live birthday website](https://banjareashwin20-debug.github.io/happy-birthday-arpita/)
+
+The live website is the HTML and JavaScript edition.
+
 A Python animation of a moonlit sakura bouquet. The program renders the scene with NumPy and Pygame and can export an MP4 using ImageIO and FFmpeg.
 
 ## Setup
